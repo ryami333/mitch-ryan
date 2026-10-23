@@ -9,7 +9,7 @@ TanStack Start (SSR) and deployed to AWS Amplify Hosting (Web Compute) via Nitro
 
 ## Commands
 
-Package manager is **Yarn 4** (`packageManager: yarn@4.17.0`); Node `^24.18.0`.
+Package manager is **Yarn 4** (`packageManager: yarn@4.17.0`); Node `^24.22.1`.
 
 - `yarn dev` — Vite dev server on http://localhost:3000
 - `yarn build` — production build to `.amplify-hosting/` (Nitro aws-amplify preset)
